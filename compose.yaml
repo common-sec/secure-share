@@ -130,7 +130,7 @@ services:
     command: ["node", "tools/lighthouse/run.mjs"]
 
   trufflehog:
-    image: trufflesecurity/trufflehog:3.99.3@sha256:63b6120f410beb64aea4e421f1ed277248e14b2942d124df289422b623f610d8
+    image: trufflesecurity/trufflehog:3.100.1@sha256:9c7a8325d43a4af2960d3f21d61a08981d8a1bf0542e007efa2e47097e386452
     <<: *hardening
     user: "1000:1000"
     volumes: *source-ro
