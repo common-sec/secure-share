@@ -151,7 +151,7 @@ services:
         --exclude-paths /work/.trufflehog-exclude
 
   semgrep:
-    image: semgrep/semgrep:1.182.1@sha256:451b3d875c00dac7ed5db5293e584a07de11449a409c10b3c2d2652f429630b6
+    image: semgrep/semgrep:1.188.0@sha256:6b9720fe4840fd9469f9189ce61a8cfa5ff6200c786e7ef5a822c3ec58f880c8
     <<: *hardening
     user: "1000:1000"
     working_dir: /work
