@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@trystero-p2p/core": "0.26.0",
-    "client-zip": "2.5.1",
+    "client-zip": "2.6.0",
     "openpgp": "6.3.2",
     "qrcode-generator": "2.0.4"
   },
